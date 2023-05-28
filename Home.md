@@ -12,7 +12,7 @@ Welcome to the DSA-4th-SEM-D-DIV-411 wiki!
 
 5.FINDING DUPLICATE ELEMENT IN AN ARRAY [FINDING DUPLICATE ELEMENTS IN AN ARRAY.txt](https://github.com/Pvidula/DSA-4th-SEM-D-DIV-411/files/11584592/FINDING.DUPLICATE.ELEMENTS.IN.AN.ARRAY.txt)
 
-6. RANDOM NUMBER GENERATION
+6.RANDOM NUMBER GENERATION
 [ABCD.txt](https://github.com/anant-strong/DSA-4th-SEM-D-Div-417/files/11585727/ABCD.txt)
 
 
@@ -24,6 +24,6 @@ Welcome to the DSA-4th-SEM-D-DIV-411 wiki!
 
 [SINGLY LINKED LIST.txt](https://github.com/Pvidula/DSA-4th-SEM-D-DIV-411/files/11584614/SINGLY.LINKED.LIST.txt)
 
-9. MATRIX MULTIPLICATION
+9.MATRIX MULTIPLICATION
 [ABCD.txt](https://github.com/anant-strong/DSA-4th-SEM-D-Div-417/files/11585682/ABCD.txt)
 
