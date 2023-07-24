@@ -1,3 +1,5 @@
+#Welcome to the DSA wiki!
+
 1.Matrix Multiplications using Pointers:-
 
 [Matrix_Mult.txt](https://github.com/Aditya3392/DSA/files/11585129/Matrix_Mult.txt)
@@ -42,11 +44,11 @@
 
 [AVL_tree.txt](https://github.com/Aditya3392/DSA/files/12141684/AVL_tree.txt)
 
-12.BSF
+12.BFS
 
 [bsf.txt](https://github.com/Aditya3392/DSA/files/12141727/bsf.txt)
 
-13.DSF
+13.DFS
 
 [DFS.txt](https://github.com/Aditya3392/DSA/files/12141701/DFS.txt)
 
@@ -57,4 +59,3 @@
 15.Dijkstra Algorithm
 
 [dijkstra.txt](https://github.com/Aditya3392/DSA/files/12141715/dijkstra.txt)
-
