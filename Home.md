@@ -1,32 +1,60 @@
-Welcome to the DSA-4th-SEM-D-DIV-411 wiki!
+1.Matrix Multiplications using Pointers:-
 
-1.FINDING THE LONGEST LINE [LONGEST LINE IN A STRING.txt](https://github.com/Pvidula/DSA-4th-SEM-D-DIV-411/files/11584564/LONGEST.LINE.IN.A.STRING.txt)
+[Matrix_Mult.txt](https://github.com/Aditya3392/DSA/files/11585129/Matrix_Mult.txt)
 
-2.SEARCHING A WORD IN A STRING [SEARCHING A WORD IN A STRING.txt](https://github.com/Pvidula/DSA-4th-SEM-D-DIV-411/files/11584575/SEARCHING.A.WORD.IN.A.STRING.txt)
+2.Find the duplicate numbers and Mod in an array:-
 
-3.SORTING TECHNIQUES [SORTING TECHNIQUES.txt](https://github.com/Pvidula/DSA-4th-SEM-D-DIV-411/files/11584585/SORTING.TECHNIQUES.txt)
+[Duplicate_no.txt](https://github.com/Aditya3392/DSA/files/11585139/Duplicate_no.txt)
 
-4.STACK OPERATIONS USING FILES 
-[ABCD.txt](https://github.com/anant-strong/DSA-4th-SEM-D-Div-417/files/11585738/ABCD.txt)
+3.Symmetric Matrix:-
 
+[Matri_Symmetry.txt](https://github.com/Aditya3392/DSA/files/11585161/Matri_Symmetry.txt)
 
-5.FINDING DUPLICATE ELEMENT IN AN ARRAY [FINDING DUPLICATE ELEMENTS IN AN ARRAY.txt](https://github.com/Pvidula/DSA-4th-SEM-D-DIV-411/files/11584592/FINDING.DUPLICATE.ELEMENTS.IN.AN.ARRAY.txt)
+4.Linklist Operations:-
 
-6.RANDOM NUMBER GENERATION
-[ABCD.txt](https://github.com/anant-strong/DSA-4th-SEM-D-Div-417/files/11585727/ABCD.txt)
+[SLL_Operations.txt](https://github.com/Aditya3392/DSA/files/11585172/SLL_Operations.txt)
 
+5.Find the longest line:-
 
-7.SYMMETRIC MATRIX
+[Files.txt](https://github.com/Aditya3392/DSA/files/11585557/Files.txt)
 
-[SYMMETRIC MATRIX.txt](https://github.com/Pvidula/DSA-4th-SEM-D-DIV-411/files/11584606/SYMMETRIC.MATRIX.txt)
+6.Searching a word in a string:-
 
-8.SINGLY LINKED LIST
+[File1.txt](https://github.com/Aditya3392/DSA/files/11585585/File1.txt)
 
-[SINGLY LINKED LIST.txt](https://github.com/Pvidula/DSA-4th-SEM-D-DIV-411/files/11584614/SINGLY.LINKED.LIST.txt)
+7.Sorting Techniques:-
 
-9.MATRIX MULTIPLICATION
-[ABCD.txt](https://github.com/anant-strong/DSA-4th-SEM-D-Div-417/files/11585682/ABCD.txt)
+[file3.txt](https://github.com/Aditya3392/DSA/files/11585603/file3.txt)
 
-10.DOUBLY LINKEDLIST ALL OPERATIONS
-[doublyLinkedList.txt](https://github.com/anant-strong/DSA-4th-SEM-D-Div-417/files/11604478/doublyLinkedList.txt)
+8.Random Number Generation:-
+
+[Random_no.txt](https://github.com/Aditya3392/DSA/files/11585722/Random_no.txt)
+
+9.Stacks
+
+[stack.txt](https://github.com/Aditya3392/DSA/files/11585743/stack.txt)
+
+10.Traversal Methods in tree
+
+[bst_traversal methods.txt](https://github.com/Aditya3392/DSA/files/12141676/bst_traversal.methods.txt)
+
+11.AVL Tree
+
+[AVL_tree.txt](https://github.com/Aditya3392/DSA/files/12141684/AVL_tree.txt)
+
+12.BSF
+
+[bsf.txt](https://github.com/Aditya3392/DSA/files/12141727/bsf.txt)
+
+13.DSF
+
+[DFS.txt](https://github.com/Aditya3392/DSA/files/12141701/DFS.txt)
+
+14.Level Traversal
+
+[Level_traversal.txt](https://github.com/Aditya3392/DSA/files/12141709/Level_traversal.txt)
+
+15.Dijkstra Algorithm
+
+[dijkstra.txt](https://github.com/Aditya3392/DSA/files/12141715/dijkstra.txt)
 
